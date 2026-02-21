@@ -1,0 +1,5 @@
+{
+  "name": "Spendify",
+  "description": "A MERN-style expense tracker application featuring AI-powered insights and auto-categorization.",
+  "requestFramePermissions": []
+}
