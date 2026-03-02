@@ -1,4 +1,6 @@
 # Spendify - MERN Stack Expense Tracker
+<img width="318" height="82" alt="Screenshot 2026-03-02 165724" src="https://github.com/user-attachments/assets/f5cb1a8a-1905-445a-8137-3c5ef33bb068" />
+
 
 Spendify is a modern expense tracking application built with the MERN stack (MongoDB, Express, React, Node.js). It features a colorful UI, budget management, custom categories, and AI-powered financial insights.
 
