@@ -65,6 +65,8 @@ Spendify is a modern expense tracking application built with the MERN stack (Mon
 3. Set your monthly budget in the Dashboard.
 4. Start adding expenses and creating custom categories!
 
-## License
+## License & Rights
+© 2026 Mayur Tayade. All rights reserved.
 
-MIT
+This project is the intellectual property of the author.
+No permission is granted to copy, use, modify, distribute, or reproduce this project or any part of its codebase without explicit written consent.
